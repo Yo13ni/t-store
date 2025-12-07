@@ -10,14 +10,23 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-
+# utiltiy packages
+  http: ^1.6.0
+  intl: ^0.20.0
+  logger: ^ 2.6.2
+  url_launcher: ^6.3.2 
+  
+#icons
+  iconsax: 
   cupertino_icons: ^1.0.8
-
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^5.0.0
-
+#state management
+  get: ^4.7.3
+  get_storage: ^2.1.1
+  provider: ^6.0.5
 
 flutter:
 
@@ -26,7 +35,7 @@ flutter:
   assets:
     - assets/images/
     - assets/icons/brands/
-    - asssets/icons/categories/
+   
     - assets/logos/
     - assets/videos/
   fonts:
@@ -36,4 +45,4 @@ flutter:
         - asset: assets/fonts/NOKIA PUREHEADLINE BOLD.TTF
           weight: 700
         - asset: NOKIA PUREHEADLINE LIGHT.TTF
-          weight: 300s
+          weight: 300
